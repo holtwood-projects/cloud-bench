@@ -215,7 +215,7 @@ YABS 内置提交协议（`yabs.sh -s <url>`），是英文圈的事实标准入
 - [ ] **确认私有服务端接受/忽略 `batch` / `samples` 字段**（schema_version 仍为 2）
 - [ ] **兼容 YABS 提交协议**（`POST /api/submit/yabs`）——半天工作量，直接接入现成社区
 - [ ] **站点公网部署**（部署步骤见私有仓库的 `docs/deploy.md`）
-- [ ] **LICENSE 选择**（目前无 license，法律上等于「保留所有权利」）
+- [x] **LICENSE 选择**：Apache-2.0（2026-11-09）
 - [ ] 个人 profile / 贡献榜（`tokscale` 靠这个做到 5k stars，社交驱动是增长关键）
 - [ ] 定期上报（探针式）——VPS 圈普遍挂探针，可积累**时间序列**，这是所有竞品都没有的维度
 

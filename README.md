@@ -219,4 +219,4 @@ git diff --check
 
 ## 许可
 
-待定。
+[Apache License 2.0](LICENSE)。
