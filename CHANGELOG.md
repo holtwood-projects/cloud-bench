@@ -5,6 +5,10 @@ Cloud Bench —— 云服务器性能评测脚本、方法论文档与开放数�
 
 ## [Unreleased]
 
+### 变更
+
+- README 的档位耗时明确标注来自无业务负载的腾讯云 4C4G 实例实测，并补充 `stage-status.tsv` 可用于对照当前机器的实际阶段耗时。
+
 ### 新增
 
 - 采用 [Apache License 2.0](LICENSE)，替换此前"无许可证（保留所有权利）"的状态。
